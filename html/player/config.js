@@ -18,4 +18,4 @@
 // ];
 
 
-var remoteMusic = "https://ik.imagekit.io/haoyu223/music/musiclist.json?updatedAt="+Date.now()
+var remoteMusic = "https://imagekit.g-haoyu.top/haoyu223/music/musiclist.json?updatedAt="+Date.now()
