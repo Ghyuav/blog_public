@@ -19,7 +19,7 @@ if (typeof remoteMusic !== 'undefined' && remoteMusic) {
     .then(response => response.json())
     .then(data => {
       if (Array.isArray(data)) {
-        localMusic = data;
+        localMusic = data.replace("ik.imagekit.io", "imagekit.g-haoyu.top");;
       }
       loadMusicScript();
     })
